@@ -4,6 +4,8 @@
 
 I'm a Computer Science graduate from Luxor University with a background in IT Support, networking, and DevOps.
 
+I recently worked as a freelance DevOps Engineer for Thara Nufa (Saudi Arabia, Dec 2025 – May 2026), where I containerized a full-stack booking platform, built GitHub Actions CI/CD pipelines, and worked on its AWS EC2 and Kubernetes (K3s) deployment setup.
+
 I'm passionate about automating workflows, building reliable infrastructure, and deploying applications using modern DevOps tools. I'm continuously improving my skills in cloud computing, containerization, CI/CD, and Kubernetes.
 
 - 🔭 Currently working on improving my DevOps and cloud engineering skills.
@@ -48,7 +50,7 @@ I'm passionate about automating workflows, building reliable infrastructure, and
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
 ### [Thara-Nufa](https://github.com/mahmoudelshazly55/Thara-Nufa)
 
@@ -57,13 +59,35 @@ I'm passionate about automating workflows, building reliable infrastructure, and
 React · TypeScript · Node.js · Express · PostgreSQL · Docker · GitHub Actions · AWS EC2 · Nginx · Kubernetes (K3s) · Traefik Ingress
 
 - Built a full-stack service booking platform using React, TypeScript, Node.js, Express, and PostgreSQL.
-- Containerized application services using Docker and Docker Compose.
-- Implemented CI/CD workflows using GitHub Actions.
-- Configured Kubernetes deployments and services using K3s.
-- Set up Traefik Ingress for Kubernetes traffic routing.
-- Worked with AWS EC2 and Nginx for application deployment and web traffic handling.
+- Containerized the application services with Docker and Docker Compose.
+- Set up a GitHub Actions CI workflow that builds and verifies the frontend and backend on every push, and a workflow that publishes Docker images to GHCR.
+- Wrote Kubernetes (K3s) manifests with Traefik Ingress routing.
+- Previously deployed to AWS EC2 behind Nginx; that environment is no longer running. A manual GitHub Actions workflow for EC2 deployment is configured in the repo.
 
 🔗 [View Repository](https://github.com/mahmoudelshazly55/Thara-Nufa)
+
+### [Apex Operations API](https://github.com/mahmoudelshazly55/apex-operations-api)
+
+**Containerized Operations API with CI Quality Gates (DevOps Assessment)**
+
+Node.js · Express · PostgreSQL · Docker · GitHub Actions · Jest · Trivy
+
+- Built a REST API with health, readiness, and version endpoints backed by PostgreSQL.
+- Set up a GitHub Actions CI pipeline with ESLint, automated Jest/Supertest tests, dependency auditing, Docker image builds, and Trivy vulnerability scanning, gated before release.
+- Documented local deployment and version rollback procedures with Docker Compose.
+
+🔗 [View Repository](https://github.com/mahmoudelshazly55/apex-operations-api)
+
+### [DevOps Project 1](https://github.com/mahmoudelshazly55/devops-project-1)
+
+**Dockerized Nginx App with a Complete CI Pipeline**
+
+Docker · Nginx · GitHub Actions · Docker Hub
+
+- Wrote a Dockerfile to serve a static web page with Nginx.
+- Built a GitHub Actions workflow that builds the Docker image and pushes it to Docker Hub on every push to main, using GitHub Secrets for credentials; the image is published on Docker Hub.
+
+🔗 [View Repository](https://github.com/mahmoudelshazly55/devops-project-1)
 
 ---
 
@@ -73,7 +97,7 @@ React · TypeScript · Node.js · Express · PostgreSQL · Docker · GitHub Acti
 - Red Hat System Administration I & II
 - GitHub Actions
 - Jenkins Fundamentals
-- AWS Cloud Practitioner Essentials
+- AWS Cloud Practitioner Essentials (course)
 - Meta Front-End Developer
 - NTI Cloud & DevOps Learning
 
